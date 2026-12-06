@@ -7,7 +7,7 @@
 | 模组 | 功能 | 下载 |
 | --- | --- | --- |
 | [Just Enough Items for Tinkerlands](https://github.com/SiRanOvO/TinkerlandsJustEnoughItems) | 在人物物品栏中搜索物品，查询配方、用途和获取途径。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsJustEnoughItems/releases/latest) |
-| [术思染的生活质量更新](https://github.com/SiRanOvO/TinkerlandsQualityOfLife) | 一套持续扩充的 Tinkerlands 便利功能，减少重复操作，让探索和日常游玩更顺手。可在模组设置中按需启用可选功能。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsQualityOfLife/releases/latest) |
+| [SiRan's Quality of Life Updates](https://github.com/SiRanOvO/TinkerlandsQualityOfLife) | 一套持续扩充的 Tinkerlands 便利功能，减少重复操作，让探索和日常游玩更顺手。可在模组设置中按需启用可选功能。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsQualityOfLife/releases/latest) |
 | [ModList](https://github.com/SiRanOvO/TinkerlandsModList) | 在主菜单为模组排序、设置别名、分组，以及单项或批量启停。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsModList/releases/latest) |
 
 下载 ZIP 后，将整个压缩包放入 Tinkerlands 安装目录中的 `mods` 文件夹，再启动游戏。更新时移除同一模组的旧版 ZIP。
