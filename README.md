@@ -13,6 +13,6 @@
 | [SiRan‘s Presonal Chinese](https://github.com/SiRanOvO/TinkerlandsPersonalChinese) | 优化简体中文译文，补充装备、饰品和套装的效果说明，统一物品和界面术语。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsPersonalChinese/releases/latest) |
 | [Action Queue for Tinkerlands](https://github.com/SiRanOvO/TinkerlandsActionQueue) | 按住 Shift 框选目标，角色会依次采集、耕地、播种或放置物品。仅单人。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsActionQueue/releases/latest) |
 | [白面鸮·抚云间](https://github.com/SiRanOvO/TinkerlandsPtilopsis) | 灵感来自《明日方舟》。白面鸮会随你探岛、抚琴协战，在你生命降到一半时自动治疗。可通过送礼解锁脑啡肽和专精训练。仅单人。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsPtilopsis/releases/latest) |
-| [神明吞噬者](https://github.com/SiRanOvO/TinkerlandsRiftSerpent) | 后期单人 Boss 战。在普通工作台制作宇宙之虫，挑战两种形态、异界连刺和高速轮射。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsRiftSerpent/releases/latest) |
+| [神明吞噬者](https://github.com/SiRanOvO/TinkerlandsDevourerOfGods) | 后期单人 Boss 战。在普通工作台制作宇宙之虫，挑战两种形态、异界连刺和高速轮射。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsDevourerOfGods/releases/latest) |
 
 下载 ZIP 后，将整个压缩包放入 Tinkerlands 安装目录中的 `mods` 文件夹，再启动游戏。更新时移除同一模组的旧版 ZIP。
