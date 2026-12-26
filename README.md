@@ -16,3 +16,12 @@
 | [神明吞噬者](https://github.com/SiRanOvO/TinkerlandsDevourerOfGods) | 后期单人 Boss 战。在普通工作台制作宇宙之虫，挑战两种形态、异界连刺和高速轮射。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsDevourerOfGods/releases/latest) |
 
 下载 ZIP 后，将整个压缩包放入 Tinkerlands 安装目录中的 `mods` 文件夹，再启动游戏。更新时移除同一模组的旧版 ZIP。
+
+## 开发工具与公共前置
+
+[SiRanLib](https://github.com/SiRanOvO/SiRanLib) · [开发者预览版](https://github.com/SiRanOvO/SiRanLib/releases/tag/v1.0.0) · [发布与下载](https://github.com/SiRanOvO/SiRanLib/releases/latest)
+
+用 `模组名:名称` 定义物品和配方，给装备添加属性和命中效果。支持独立打包，也可以让多个 Mod 共用一份前置。当前面向单人模式。
+
+- 玩家只在所用 Mod 要求时安装一份 `SiRanLib.zip`，保留压缩格式。
+- 作者可解压 `SiRanLib-SDK.zip` 创建项目，或解压 `SiRanLib-Examples.zip` 试玩并修改示例。
