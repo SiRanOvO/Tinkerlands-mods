@@ -19,9 +19,9 @@ Place the ZIP file as-is in the `mods` folder of your Tinkerlands installation a
 
 ## Developer tools and shared runtime
 
-[SiRanLib](https://github.com/SiRanOvO/SiRanLib/blob/main/README.en.md) · [Developer Preview](https://github.com/SiRanOvO/SiRanLib/releases/tag/v1.0.0) · [Releases and downloads](https://github.com/SiRanOvO/SiRanLib/releases/latest)
+[SiRanLib](https://github.com/SiRanOvO/SiRanLib/blob/main/README.en.md) · [Developer Preview](https://github.com/SiRanOvO/SiRanLib/releases/tag/v1.1.0) · [Releases and downloads](https://github.com/SiRanOvO/SiRanLib/releases/latest)
 
 Define items and recipes by name, such as `foundry:machine`, and add equipment bonuses and on-hit effects. Ship a standalone mod or share one runtime across several mods. This preview targets single-player games.
 
 - Players only need `SiRanLib.zip` when a mod requires it. Install one copy and leave it zipped.
-- Mod authors can extract `SiRanLib-SDK.zip` to create a project or `SiRanLib-Examples.zip` to play and edit the examples.
+- Mod authors can use `SiRanLib-SDK.zip` to [choose and sync modules](https://github.com/SiRanOvO/SiRanLib/blob/main/docs/modules.en.md) or extract `SiRanLib-Examples.zip` to play and edit the examples.
