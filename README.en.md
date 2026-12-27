@@ -10,6 +10,7 @@ This repository contains only the Tinkerlands mod overview and distribution link
 | [SiRan's Quality of Life Updates](https://github.com/SiRanOvO/TinkerlandsQualityOfLife/blob/main/README.en.md) | A growing collection of quality-of-life improvements for Tinkerlands that reduces repetitive tasks and makes exploration and everyday play smoother. Enable optional features in Mod Settings. | [Releases and downloads](https://github.com/SiRanOvO/TinkerlandsQualityOfLife/releases/latest) |
 | [ModList](https://github.com/SiRanOvO/TinkerlandsModList#english) | Sort, rename, group and toggle installed mods from the main menu. | [Releases and downloads](https://github.com/SiRanOvO/TinkerlandsModList/releases/latest) |
 | [Point Shop for Tinkerlands](https://github.com/SiRanOvO/TinkerlandsPointShop/blob/main/README.en.md) | Collect island points and redeem selected random gear, blueprints, and boss loot. Single-player only. | [Releases and downloads](https://github.com/SiRanOvO/TinkerlandsPointShop/releases/latest) |
+| [Tinkerlands Storage](https://github.com/SiRanOvO/TinkerlandsStorage/blob/main/README.en.md) | Build a storage network, craft from stock and access it across islands. Single-player only. Requires [SiRanLib](https://github.com/SiRanOvO/SiRanLib/releases/latest) runtime 1.1.0 or a later 1.x release. | [Releases and downloads](https://github.com/SiRanOvO/TinkerlandsStorage/releases/latest) |
 | [SiRan‘s Presonal Chinese](https://github.com/SiRanOvO/TinkerlandsPersonalChinese/blob/main/README.en.md) | Revises Simplified Chinese translations, clarifies equipment and set bonuses, and standardizes item and menu terms. | [Releases and downloads](https://github.com/SiRanOvO/TinkerlandsPersonalChinese/releases/latest) |
 | [Action Queue for Tinkerlands](https://github.com/SiRanOvO/TinkerlandsActionQueue/blob/main/README.en.md) | Hold Shift and drag to queue gathering, tilling, planting, and building. Single-player only. | [Releases and downloads](https://github.com/SiRanOvO/TinkerlandsActionQueue/releases/latest) |
 | [Ptilopsis: Among the Clouds](https://github.com/SiRanOvO/TinkerlandsPtilopsis/blob/main/docs/README.en.md) | An Arknights-inspired companion who explores islands with you, fights by your side and heals you at half HP. Give her gifts to unlock Enkephalin and mastery training. Single-player only. | [Releases and downloads](https://github.com/SiRanOvO/TinkerlandsPtilopsis/releases/latest) |
@@ -19,9 +20,9 @@ Place the ZIP file as-is in the `mods` folder of your Tinkerlands installation a
 
 ## Developer tools and shared runtime
 
-[SiRanLib](https://github.com/SiRanOvO/SiRanLib/blob/main/README.en.md) · [Developer Preview](https://github.com/SiRanOvO/SiRanLib/releases/tag/v1.1.0) · [Releases and downloads](https://github.com/SiRanOvO/SiRanLib/releases/latest)
+[SiRanLib](https://github.com/SiRanOvO/SiRanLib/blob/main/README.en.md) · [Releases and downloads](https://github.com/SiRanOvO/SiRanLib/releases/latest)
 
-Define items and recipes by name, such as `foundry:machine`, and add equipment bonuses and on-hit effects. Ship a standalone mod or share one runtime across several mods. This preview targets single-player games.
+Define items and recipes by name, such as `foundry:machine`, and add equipment bonuses and on-hit effects. Ship a standalone mod or share one runtime across several mods. In single-player, the runtime saves building IDs on each island and matches placed buildings by key when mod order changes.
 
 - Players only need `SiRanLib.zip` when a mod requires it. Install one copy and leave it zipped.
 - Mod authors can use `SiRanLib-SDK.zip` to [choose and sync modules](https://github.com/SiRanOvO/SiRanLib/blob/main/docs/modules.en.md) or extract `SiRanLib-Examples.zip` to play and edit the examples.
