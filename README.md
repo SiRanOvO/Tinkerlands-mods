@@ -13,7 +13,7 @@
 | [Tinkerlands Storage](https://github.com/SiRanOvO/TinkerlandsStorage) | 在主岛搭建储物网络，用库存制作，跨岛无线存取。仅单人，需 [SiRanLib](https://github.com/SiRanOvO/SiRanLib/releases/latest) 运行库 1.1.0 或更高的 1.x 版本。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsStorage/releases/latest) |
 | [SiRan‘s Presonal Chinese](https://github.com/SiRanOvO/TinkerlandsPersonalChinese) | 优化简体中文译文，补充装备、饰品和套装的效果说明，统一物品和界面术语。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsPersonalChinese/releases/latest) |
 | [Action Queue for Tinkerlands](https://github.com/SiRanOvO/TinkerlandsActionQueue) | 按住 Shift 框选目标，角色会依次采集、耕地、播种或放置物品。仅单人。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsActionQueue/releases/latest) |
-| [painter](https://github.com/SiRanOvO/TinkerlandsPainter) | 在大地图上给地板、墙和家具逐格上色，画出小地图也能看到的像素画。仅单人。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsPainter/releases/latest) |
+| [painter](https://github.com/SiRanOvO/TinkerlandsPainter) | 在大地图上为地板、墙和家具逐格设置 RGB 颜色，像素画同步显示在小地图上。仅单人。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsPainter/releases/latest) |
 | [白面鸮·抚云间](https://github.com/SiRanOvO/TinkerlandsPtilopsis) | 灵感来自《明日方舟》。白面鸮会随你探岛、抚琴协战，在你生命降到一半时自动治疗。可通过送礼解锁脑啡肽和专精训练。仅单人。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsPtilopsis/releases/latest) |
 | [神明吞噬者](https://github.com/SiRanOvO/TinkerlandsDevourerOfGods) | 后期单人 Boss 战。在普通工作台制作宇宙之虫，挑战两种形态、异界连刺和高速轮射。 | [发布与下载](https://github.com/SiRanOvO/TinkerlandsDevourerOfGods/releases/latest) |
 
